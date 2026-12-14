@@ -1,4 +1,4 @@
-# Third-party notices · Quickpad 1.5.0
+# Third-party notices · Quickpad 1.6.0
 
 The following components retain their own terms. The portable application includes LICENSE.electron.txt and LICENSES.chromium.html in the Electron distribution. See the accompanying Chromium notices for Chromium, Node.js and other runtime components.
 

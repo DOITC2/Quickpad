@@ -1,0 +1,39 @@
+Quickpad Freeware License — Version 1.0
+Copyright (c) 2026 DOITC2. All rights reserved.
+
+1. Permission to use
+DOITC2 grants you a non-exclusive, non-transferable, royalty-free license
+to download and run the official Quickpad binaries for personal, educational
+and commercial use. You may keep backup copies for your own use and install
+Quickpad on devices you control. Each user may download it free of charge.
+
+2. Distribution and modifications
+Do not sell, rent, sublicense, redistribute, mirror, repackage or share copies
+of Quickpad, including unmodified copies. Share this official link instead:
+https://github.com/DOITC2/Quickpad/releases
+
+Do not modify Quickpad, create derivative versions or reverse engineer it,
+except to the extent applicable law permits despite these terms. Using built-in
+customization and exporting your own settings are permitted. No license to
+Quickpad's proprietary source code is granted. You may share the official
+download link and use the published screenshots to describe Quickpad.
+
+3. Your work and third-party software
+You keep your rights to code, data and other work you create with Quickpad.
+This license applies only to the proprietary parts of Quickpad. Third-party
+components retain their own licenses. Nothing here limits rights granted by
+those licenses, including any applicable rights to modify or replace those
+components or reverse engineer for debugging such modifications. Refer to
+THIRD_PARTY_NOTICES.md and the accompanying Electron and Chromium notices.
+
+4. Safety and warranty
+Only run code and tools you trust. Programs and terminals run with your
+account's permissions. You are responsible for reviewing code and backing up
+your work. To the maximum extent permitted by law, Quickpad is provided
+as is without warranties of any kind and DOITC2 disclaims liability for
+damages arising from its use. Mandatory rights under applicable law remain
+unaffected.
+
+5. Termination
+If you breach these terms your permission to use Quickpad ends. Stop using
+it and remove your copies. The third-party licenses remain independent.
